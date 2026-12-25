@@ -122,6 +122,7 @@ export const TR_LABELS = Object.freeze({
     themeSystem: "Sistem varsayilani",
     themeLight: "Acik",
     themeDark: "Koyu",
+    themeTurkuaz: "Turkuaz",
     language: "Dil",
     languageSystem: "Sistem varsayilani",
     languageTr: "Turkce",

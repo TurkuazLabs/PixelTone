@@ -60,6 +60,7 @@ export const APP_CONFIG = Object.freeze({
     system: "system",
     light: "light",
     dark: "dark",
+    turkuaz: "turkuaz",
   }),
   languages: Object.freeze({
     system: "system",

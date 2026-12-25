@@ -116,6 +116,7 @@ export const EN_LABELS = Object.freeze({
     themeSystem: "System default",
     themeLight: "Light",
     themeDark: "Dark",
+    themeTurkuaz: "Turkuaz",
     language: "Language",
     languageSystem: "System default",
     languageTr: "Turkish",

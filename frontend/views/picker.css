@@ -8,34 +8,15 @@
 Bagimli Oldugu Katman: View
 */
 
+@import "./theme-tokens.css";
+
 :root {
-  color-scheme: light;
-  --pt-picker-card-bg: rgba(255, 255, 255, 0.96);
-  --pt-picker-card-text: #172033;
-  --pt-picker-muted: #64708a;
-  --pt-picker-border: rgba(23, 32, 51, 0.18);
-  --pt-picker-accent: #2f6fe5;
+  --pt-picker-card-bg: var(--pt-ui-surface);
+  --pt-picker-card-text: var(--pt-ui-text);
+  --pt-picker-muted: var(--pt-ui-text-muted);
+  --pt-picker-border: var(--pt-ui-border);
+  --pt-picker-accent: var(--pt-ui-primary);
   --pt-picker-columns: 9;
-}
-
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --pt-picker-card-bg: rgba(17, 24, 39, 0.94);
-  --pt-picker-card-text: #f8fafc;
-  --pt-picker-muted: #cbd5e1;
-  --pt-picker-border: rgba(255, 255, 255, 0.22);
-  --pt-picker-accent: #60a5fa;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    color-scheme: dark;
-    --pt-picker-card-bg: rgba(17, 24, 39, 0.94);
-    --pt-picker-card-text: #f8fafc;
-    --pt-picker-muted: #cbd5e1;
-    --pt-picker-border: rgba(255, 255, 255, 0.22);
-    --pt-picker-accent: #60a5fa;
-  }
 }
 
 * {

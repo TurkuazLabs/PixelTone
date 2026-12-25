@@ -33,6 +33,7 @@ pub const COPY_FORMAT_RGB: &str = "rgb";
 pub const THEME_SYSTEM: &str = "system";
 pub const THEME_LIGHT: &str = "light";
 pub const THEME_DARK: &str = "dark";
+pub const THEME_TURKUAZ: &str = "turkuaz";
 pub const DEFAULT_THEME: &str = THEME_SYSTEM;
 
 pub const LANGUAGE_SYSTEM: &str = "system";
@@ -73,5 +74,5 @@ pub const ERROR_IMPORT_EMPTY: &str = "YAML import icerigi bos olamaz.";
 pub const ERROR_TRANSFER_VERSION: &str = "Desteklenmeyen PixelTone palet surumu.";
 pub const ERROR_PICKER_SHORTCUT_EMPTY: &str = "Picker kisayolu bos olamaz.";
 pub const ERROR_COPY_FORMAT_INVALID: &str = "Varsayilan kopyalama formati hex veya rgb olmalidir.";
-pub const ERROR_THEME_INVALID: &str = "Tema system, light veya dark olmalidir.";
+pub const ERROR_THEME_INVALID: &str = "Tema system, light, dark veya turkuaz olmalidir.";
 pub const ERROR_LANGUAGE_INVALID: &str = "Dil system, tr veya en olmalidir.";

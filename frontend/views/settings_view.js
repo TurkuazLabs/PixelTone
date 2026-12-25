@@ -58,6 +58,7 @@ export const settingsView = Object.freeze({
     appendOption(dom.theme, APP_CONFIG.themes.system, labels.settings.themeSystem);
     appendOption(dom.theme, APP_CONFIG.themes.light, labels.settings.themeLight);
     appendOption(dom.theme, APP_CONFIG.themes.dark, labels.settings.themeDark);
+    appendOption(dom.theme, APP_CONFIG.themes.turkuaz, labels.settings.themeTurkuaz);
 
     dom.language.innerHTML = "";
     appendOption(dom.language, APP_CONFIG.languages.system, labels.settings.languageSystem);
