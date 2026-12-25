@@ -1,0 +1,81 @@
+/*
+Dosya Yolu: REPO_ROOT/frontend/views/theme-tokens.css
+Amac: DevStandards v3.6.1 tema adayinin ortak gorunum renkleri
+Modul - View CSS
+Version: 1.2.2
+Aciklama: 2afad1d1d34ce7cd88443aeee9f608d53dad33c0; neutral light, neutral dark and independent Turkuaz. Theme resolution stays system/light/dark with an explicit Turkuaz option.
+Bagimli Oldugu Katman: View
+*/
+:root {
+  color-scheme: light;
+  --pt-ui-background: #F5F5F7;
+  --pt-ui-surface: #FFFFFF;
+  --pt-ui-surface-muted: #ECECEF;
+  --pt-ui-text: #1D1D1F;
+  --pt-ui-text-muted: #5B5B60;
+  --pt-ui-primary: #005DB8;
+  --pt-ui-on-primary: #FFFFFF;
+  --pt-ui-accent: #0A84FF;
+  --pt-ui-border: #787880;
+  --pt-ui-focus: #0055A5;
+  --pt-ui-success: #166534;
+  --pt-ui-warning: #92400E;
+  --pt-ui-error: #B91C1C;
+  --pt-ui-info: #1D4ED8;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --pt-ui-background: #202020;
+  --pt-ui-surface: #2B2B2B;
+  --pt-ui-surface-muted: #383838;
+  --pt-ui-text: #F5F5F5;
+  --pt-ui-text-muted: #C8C8C8;
+  --pt-ui-primary: #8EC5FF;
+  --pt-ui-on-primary: #101B2A;
+  --pt-ui-accent: #60CDFF;
+  --pt-ui-border: #8C8C8C;
+  --pt-ui-focus: #9BCBFF;
+  --pt-ui-success: #86EFAC;
+  --pt-ui-warning: #FDE68A;
+  --pt-ui-error: #FCA5A5;
+  --pt-ui-info: #93C5FD;
+}
+
+:root[data-theme="turkuaz"] {
+  color-scheme: light;
+  --pt-ui-background: #E9FBF9;
+  --pt-ui-surface: #FFFFFF;
+  --pt-ui-surface-muted: #CCFBF1;
+  --pt-ui-text: #115E59;
+  --pt-ui-text-muted: #475569;
+  --pt-ui-primary: #0F766E;
+  --pt-ui-on-primary: #FFFFFF;
+  --pt-ui-accent: #0D9488;
+  --pt-ui-border: #0F766E;
+  --pt-ui-focus: #115E59;
+  --pt-ui-success: #166534;
+  --pt-ui-warning: #92400E;
+  --pt-ui-error: #B91C1C;
+  --pt-ui-info: #1D4ED8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme]) {
+    color-scheme: dark;
+    --pt-ui-background: #202020;
+    --pt-ui-surface: #2B2B2B;
+    --pt-ui-surface-muted: #383838;
+    --pt-ui-text: #F5F5F5;
+    --pt-ui-text-muted: #C8C8C8;
+    --pt-ui-primary: #8EC5FF;
+    --pt-ui-on-primary: #101B2A;
+    --pt-ui-accent: #60CDFF;
+    --pt-ui-border: #8C8C8C;
+    --pt-ui-focus: #9BCBFF;
+    --pt-ui-success: #86EFAC;
+    --pt-ui-warning: #FDE68A;
+    --pt-ui-error: #FCA5A5;
+    --pt-ui-info: #93C5FD;
+  }
+}

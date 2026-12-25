@@ -9,7 +9,7 @@
 use crate::config::app_config::{
     COPY_FORMAT_HEX, COPY_FORMAT_RGB, ERROR_COPY_FORMAT_INVALID, ERROR_LANGUAGE_INVALID,
     ERROR_PICKER_SHORTCUT_EMPTY, ERROR_THEME_INVALID, LANGUAGE_EN, LANGUAGE_SYSTEM, LANGUAGE_TR,
-    THEME_DARK, THEME_LIGHT, THEME_SYSTEM,
+    THEME_DARK, THEME_LIGHT, THEME_SYSTEM, THEME_TURKUAZ,
 };
 use crate::models::settings::AppSettings;
 use crate::repositories::settings_repository::SettingsRepository;
@@ -51,7 +51,7 @@ impl SettingsService {
 
         if !matches!(
             settings.theme.as_str(),
-            THEME_SYSTEM | THEME_LIGHT | THEME_DARK
+            THEME_SYSTEM | THEME_LIGHT | THEME_DARK | THEME_TURKUAZ
         ) {
             return Err(ERROR_THEME_INVALID.to_string());
         }
@@ -109,6 +109,14 @@ mod tests {
         assert!(
             SettingsService::validate(settings("Ctrl+Shift+P", "lab", "system", "system")).is_err()
         );
+    }
+
+    #[test]
+    fn validate_accepts_turkuaz_theme() {
+        let result = SettingsService::validate(settings(
+            "CommandOrControl+Shift+P", "hex", " TURKUAZ ", "en",
+        )).expect("Turkuaz theme should be valid");
+        assert_eq!(result.theme, "turkuaz");
     }
 
     #[test]

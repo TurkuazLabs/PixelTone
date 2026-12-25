@@ -13,7 +13,7 @@ let mediaQuery = null;
 let mediaHandler = null;
 
 function normalize(value) {
-  if (value === APP_CONFIG.themes.light || value === APP_CONFIG.themes.dark) {
+  if (value === APP_CONFIG.themes.light || value === APP_CONFIG.themes.dark || value === APP_CONFIG.themes.turkuaz) {
     return value;
   }
 

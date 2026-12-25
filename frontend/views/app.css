@@ -8,75 +8,44 @@
 Bagimli Oldugu Katman: View
 */
 
+@import "./theme-tokens.css";
+
 :root {
-  color-scheme: light;
-  --pt-bg: #f6f8fc;
-  --pt-surface: #ffffff;
-  --pt-body-bg: radial-gradient(circle at top left, #ffffff 0, #f6f8fc 34%, #edf4ff 100%);
-  --pt-hero-bg: linear-gradient(135deg, #ffffff, #edf4ff);
-  --pt-card-bg: rgba(255, 255, 255, 0.92);
-  --pt-input-bg: #ffffff;
-  --pt-footer-bg: rgba(255, 255, 255, 0.72);
-  --pt-sidebar-bg: rgba(255, 255, 255, 0.9);
-  --pt-sidebar-border: #dfe6f5;
-  --pt-nav-hover: #eef3ff;
-  --pt-surface-soft: #eef3ff;
-  --pt-text: #172033;
-  --pt-muted: #64708a;
-  --pt-border: #dfe6f5;
-  --pt-primary: #4f8cff;
-  --pt-primary-dark: #2f6fe5;
+  --pt-bg: var(--pt-ui-background);
+  --pt-surface: var(--pt-ui-surface);
+  --pt-body-bg: var(--pt-ui-background);
+  --pt-hero-bg: var(--pt-ui-surface-muted);
+  --pt-card-bg: var(--pt-ui-surface);
+  --pt-input-bg: var(--pt-ui-surface);
+  --pt-footer-bg: var(--pt-ui-surface);
+  --pt-sidebar-bg: var(--pt-ui-surface);
+  --pt-sidebar-border: var(--pt-ui-border);
+  --pt-nav-hover: var(--pt-ui-surface-muted);
+  --pt-surface-soft: var(--pt-ui-surface-muted);
+  --pt-text: var(--pt-ui-text);
+  --pt-muted: var(--pt-ui-text-muted);
+  --pt-border: var(--pt-ui-border);
+  --pt-primary: var(--pt-ui-primary);
+  --pt-primary-dark: var(--pt-ui-primary);
+  --pt-on-primary: var(--pt-ui-on-primary);
+  --pt-focus: var(--pt-ui-focus);
   --pt-danger: #c83c4a;
   --pt-danger-soft: #fff1f2;
   --pt-radius-lg: 24px;
   --pt-radius-md: 16px;
-  --pt-shadow: 0 18px 45px rgba(34, 65, 130, 0.12);
+  --pt-shadow: 0 18px 45px rgba(0, 0, 0, 0.12);
 }
 
 :root[data-theme="dark"] {
-  color-scheme: dark;
-  --pt-bg: #0b1220;
-  --pt-surface: #111a2b;
-  --pt-surface-soft: #182338;
-  --pt-text: #edf4ff;
-  --pt-muted: #9aacc4;
-  --pt-border: #2a3850;
-  --pt-primary: #5b9cff;
-  --pt-primary-dark: #82b4ff;
   --pt-danger: #ff7b86;
   --pt-danger-soft: #321b23;
-  --pt-body-bg: radial-gradient(circle at top left, #172236 0, #0b1220 38%, #08101c 100%);
-  --pt-hero-bg: linear-gradient(135deg, #141f32, #10192a);
-  --pt-card-bg: rgba(17, 26, 43, 0.94);
-  --pt-input-bg: #0d1727;
-  --pt-footer-bg: rgba(17, 26, 43, 0.82);
-  --pt-sidebar-bg: rgba(11, 18, 32, 0.96);
-  --pt-sidebar-border: #25334a;
-  --pt-nav-hover: #182338;
   --pt-shadow: 0 18px 45px rgba(0, 0, 0, 0.26);
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
-    color-scheme: dark;
-    --pt-bg: #0b1220;
-    --pt-surface: #111a2b;
-    --pt-surface-soft: #182338;
-    --pt-text: #edf4ff;
-    --pt-muted: #9aacc4;
-    --pt-border: #2a3850;
-    --pt-primary: #5b9cff;
-    --pt-primary-dark: #82b4ff;
     --pt-danger: #ff7b86;
     --pt-danger-soft: #321b23;
-    --pt-body-bg: radial-gradient(circle at top left, #172236 0, #0b1220 38%, #08101c 100%);
-    --pt-hero-bg: linear-gradient(135deg, #141f32, #10192a);
-    --pt-card-bg: rgba(17, 26, 43, 0.94);
-    --pt-input-bg: #0d1727;
-    --pt-footer-bg: rgba(17, 26, 43, 0.82);
-    --pt-sidebar-bg: rgba(11, 18, 32, 0.96);
-    --pt-sidebar-border: #25334a;
-    --pt-nav-hover: #182338;
     --pt-shadow: 0 18px 45px rgba(0, 0, 0, 0.26);
   }
 }
@@ -335,14 +304,15 @@ select.pt-input {
   padding: 0 18px;
   border: 0;
   border-radius: var(--pt-radius-md);
-  color: #ffffff;
+  color: var(--pt-on-primary);
   background: var(--pt-primary);
-  box-shadow: 0 12px 24px rgba(79, 140, 255, 0.22);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
   cursor: pointer;
 }
 
 .pt-button:hover {
   background: var(--pt-primary-dark);
+  box-shadow: inset 0 0 0 2px var(--pt-on-primary);
 }
 
 .pt-button-secondary {
@@ -353,7 +323,7 @@ select.pt-input {
 }
 
 .pt-button-secondary:hover {
-  color: #ffffff;
+  color: var(--pt-on-primary);
 }
 
 .pt-status {
@@ -436,7 +406,7 @@ select.pt-input {
 }
 
 .pt-mini-button:hover:not(:disabled) {
-  color: #ffffff;
+  color: var(--pt-on-primary);
   border-color: var(--pt-primary-dark);
   background: var(--pt-primary-dark);
 }
@@ -517,7 +487,7 @@ select.pt-input {
 .pt-settings-toggle input {
   width: 20px;
   height: 20px;
-  accent-color: var(--pt-primary);
+  accent-color: var(--pt-ui-accent);
 }
 
 .pt-settings-field .pt-label {
@@ -749,4 +719,9 @@ select.pt-input {
   .pt-capture-meta {
     justify-items: start;
   }
+}
+
+button:focus-visible, input:focus-visible, select:focus-visible, a:focus-visible {
+  outline: 2px solid var(--pt-focus);
+  outline-offset: 2px;
 }

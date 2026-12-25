@@ -8,49 +8,17 @@
 Bagimli Oldugu Katman: View
 */
 
+@import "./theme-tokens.css";
+
 :root {
-  color-scheme: light;
+  --sp-text: var(--pt-ui-text);
+  --sp-muted: var(--pt-ui-text-muted);
+  --sp-accent: var(--pt-ui-primary);
+  --sp-border: var(--pt-ui-border);
+  --sp-card: var(--pt-ui-surface);
+  --sp-body: var(--pt-ui-background);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  --sp-text: #172033;
-  --sp-muted: rgba(38, 55, 79, 0.66);
-  --sp-accent: #0e7490;
-  --sp-border: rgba(40, 70, 100, 0.13);
-  --sp-card: rgba(255, 255, 255, 0.86);
-  --sp-body:
-    radial-gradient(circle at 16% 18%, rgba(34, 211, 238, 0.18), transparent 34%),
-    radial-gradient(circle at 84% 82%, rgba(96, 165, 250, 0.15), transparent 36%),
-    linear-gradient(145deg, #f7fbff 0%, #edf5ff 52%, #f7fbff 100%);
-  --sp-shadow: 0 26px 70px rgba(39, 75, 120, 0.18);
-}
-
-:root[data-theme="dark"] {
-  color-scheme: dark;
-  --sp-text: #f7fbff;
-  --sp-muted: rgba(224, 237, 255, 0.58);
-  --sp-accent: #67e8f9;
-  --sp-border: rgba(255, 255, 255, 0.09);
-  --sp-card: rgba(10, 18, 31, 0.82);
-  --sp-body:
-    radial-gradient(circle at 16% 18%, rgba(34, 211, 238, 0.2), transparent 34%),
-    radial-gradient(circle at 84% 82%, rgba(96, 165, 250, 0.15), transparent 36%),
-    linear-gradient(145deg, #07101d 0%, #101827 52%, #080e18 100%);
-  --sp-shadow: 0 26px 70px rgba(0, 0, 0, 0.4);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme]) {
-    color-scheme: dark;
-    --sp-text: #f7fbff;
-    --sp-muted: rgba(224, 237, 255, 0.58);
-    --sp-accent: #67e8f9;
-    --sp-border: rgba(255, 255, 255, 0.09);
-    --sp-card: rgba(10, 18, 31, 0.82);
-    --sp-body:
-      radial-gradient(circle at 16% 18%, rgba(34, 211, 238, 0.2), transparent 34%),
-      radial-gradient(circle at 84% 82%, rgba(96, 165, 250, 0.15), transparent 36%),
-      linear-gradient(145deg, #07101d 0%, #101827 52%, #080e18 100%);
-    --sp-shadow: 0 26px 70px rgba(0, 0, 0, 0.4);
-  }
+  --sp-shadow: 0 26px 70px rgba(0, 0, 0, 0.18);
 }
 
 * {
