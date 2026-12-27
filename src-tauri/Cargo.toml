@@ -7,6 +7,7 @@
 # Bagimli Oldugu Katman: Config
 
 [package]
+license = "MPL-2.0"
 name = "pixeltone"
 version = "1.2.2"
 description = "PixelTone platform independent color picker and palette manager"
