@@ -144,3 +144,7 @@ npm run ci:windows
 Ana GitHub CI, private-repo hosted runner kota/billing sorunundan bagimsiz olmak icin `self-hosted + windows + x64 + pixeltone` runner kullanir.
 
 Detaylar `docs/BUILD.md`, `docs/INSTALL.md`, `docs/CI.md`, `docs/RELEASE.md` ve `docs/WAYLAND_PICKER.md` dosyalarindadir.
+
+## Kaynak kod lisansi
+
+TurkuazLabs'in hak sahibi oldugu proje kaynak kodu [MPL-2.0](LICENSE) altindadir. Kaynak kapsami, ucuncu taraf bileşenleri ve marka/Pro sinirlari [LICENSING.md](LICENSING.md) dosyasinda tanimlidir.
